@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simple Semantic Website</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>My Website</h1>
+        <nav class="nav">
+            <ul>
+                <li><a href="#home" aria-current="page">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="home">
+            <section>
+                <h2>Welcome</h2>
+                <p>This is a simple semantic HTML site with external CSS.</p>
+            </section>
+        </div>
+
+        <div class="cont">
+            <section class="about">
+                <h2>About</h2>
+                <p>We provide simple web templates to get you started quickly.</p>
+            </section>
+
+            <section class="imgCont">
+                <img class="img" src="../assets/Screenshot (42).png">
+                <p>The name is Michael Mortty, I'm a front-end developer </p>
+            </section>
+
+            <section class="services">
+                <h2>Services</h2>
+                <ul>
+                    <li>Web Design</li>
+                    <li>Development</li>
+                    <li>Training</li>
+                </ul>
+            </section>
+        </div>
+
+        <div>
+            <section>
+                <h2>Contact</h2>
+                <form>
+                    <div class="contact1">
+                        <div>
+                            <label for="name">First Name</label>
+                            <input id="name" type="text" />
+                        </div>
+
+
+                        <div>
+                            <label for="name">Last Name</label>
+                            <input id="name" type="text" />
+                        </div>
+
+                    </div>
+                    <div class="contact2">
+                        <div>
+                            <label for="name">Username</label>
+                            <input id="name" type="text" />
+                        </div>
+
+
+                        <div>
+                            <label for="email">Email</label>
+                            <input id="email" type="email" />
+                        </div>
+
+                    </div>
+                    <button class="send" type="submit">Send</button>
+                </form>
+            </section>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My Website</p>
+    </footer>
+</body>
+
+</html>

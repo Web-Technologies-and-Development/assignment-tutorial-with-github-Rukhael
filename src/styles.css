@@ -1,0 +1,141 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+
+}
+
+header{
+    background: rgb(162, 193, 162);
+    color: black;
+    padding-inline: 1em;
+    display: flex;
+    justify-content:space-between ;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px
+}
+header h1{
+    color: green;
+}
+
+main h2{
+    color: green;
+}
+
+footer {
+  background: rgb(162, 193, 162);
+  color: white;
+  padding: 1em;
+}
+
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.home h2{
+    padding-inline: 150px ;
+}
+
+.nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.cont{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    
+}
+.about{
+    width: 40%;
+    border-radius: 10px;
+    background-color:rgb(162, 193, 162);
+    padding: 20px;
+    box-shadow: 2px 1px 10px rgba(0, 0, 0, 0.648);
+}
+.services{
+    width: 40%;
+    border-radius: 10px;
+    background-color:rgb(162, 193, 162);
+    padding: 20px;
+    box-shadow: 2px 1px 10px rgba(0, 0, 0, 0.648);
+}
+
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 1em;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+}
+
+main {
+  padding: 1em;
+}
+
+section {
+  margin-bottom: 2em;
+}
+
+.img{
+    width: 120px;
+    border-radius: 40%;
+    
+}
+.imgCont{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    width: 40%;
+    border-radius: 10px;
+    background-color:rgb(162, 193, 162);
+    padding: 20px;
+    box-shadow: 2px 1px 10px rgba(0, 0, 0, 0.648);
+}
+.contact1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    
+}
+/* }.contact1 input{
+    width: 30%;
+    margin-inline-end: 20px;
+} */
+
+.contact2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+/* .contact2 input{
+    width: 30%;
+    margin-inline-end: 20px;
+} */
+
+form {
+  display: grid;
+  gap: 0.5em;
+  
+}
+
+button {
+  background: #333;
+  color: white;
+  padding: 0.5em;
+  border: none;
+  cursor: pointer;
+}
